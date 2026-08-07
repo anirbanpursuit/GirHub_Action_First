@@ -5,7 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Print Welcome Comment
-        run:
+        run: |
           echo "Hello World"
           echo "I am Anirban"
       - name: Print GoodBye
